@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lumière Boulangerie - Artisan breads, luxury pastries, and custom cakes using traditional French techniques.">
+    <meta name="keywords" content="bakery, luxury pastry, croissant, sourdough, cakes, artisan bread">
+    <title>Lumière Boulangerie | Artisan Bakery</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">Lumière.</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">Our Story</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#blog">Journal</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-icons">
+                <div class="cart-btn" onclick="toggleCart()">
+                    <i class="fa-solid fa-basket-shopping"></i>
+                    <span id="cart-count">0</span>
+                </div>
+                <div class="hamburger" onclick="toggleMobileMenu()">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="subtitle">Est. 1924</span>
+            <h1>The Art of <br><em>French Pastry</em></h1>
+            <p>Experience the crunch of fresh sourdough and the elegance of handcrafted patisserie.</p>
+            <a href="#menu" class="btn btn-primary">Order Now</a>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container split-layout">
+            <div class="split-image">
+                
+                <img src="https://images.unsplash.com/photo-1556910103-1c02745a30bf?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Baker Craftsmanship">
+            </div>
+            <div class="split-text">
+                <span class="section-tag">Craftsmanship</span>
+                <h2>Tradition Meets Luxury</h2>
+                <p>At Lumière, we believe that bread is the soul of the table. Using organic flour milled locally and a 100-year-old sourdough starter, our bakers work through the night to ensure every crust is perfectly golden by sunrise.</p>
+                <p>From the flakiness of our croissants to the rich ganache of our signature tarts, every bite is a testament to patience and quality.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="section bg-darker">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">Taste the difference</span>
+                <h2>Our Menu</h2>
+            </div>
+            
+            <div class="menu-tabs">
+                <button class="tab-btn active" onclick="filterMenu('all')">All</button>
+                <button class="tab-btn" onclick="filterMenu('bread')">Breads</button>
+                <button class="tab-btn" onclick="filterMenu('pastry')">Pastries</button>
+                <button class="tab-btn" onclick="filterMenu('cake')">Cakes</button>
+            </div>
+
+            <div class="menu-grid" id="menu-container">
+                </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="section">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Visual Feast</h2>
+            </div>
+            <div class="gallery-grid">
+                
+                <img src="https://images.unsplash.com/photo-1555507036-ab1f40388085?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Croissant">
+                
+                <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Bread">
+                
+                <img src="https://images.unsplash.com/photo-1519340333755-56e9c1d04579?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Cake">
+                
+
+[Image of cinnamon roll]
+
+                <img src="https://images.unsplash.com/photo-1605807646983-377bc8a764b1?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Pastry">
+            </div>
+        </div>
+    </section>
+
+    <section id="blog" class="section bg-darker">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>The Baker's Journal</h2>
+            </div>
+            <div class="blog-grid">
+                <article class="blog-card">
+                    <img src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Blog 1">
+                    <div class="blog-content">
+                        <span class="date">Oct 12, 2023</span>
+                        <h3>Why We Use Wild Yeast</h3>
+                        <p>Discover the health benefits and complex flavors of natural fermentation.</p>
+                        <a href="#" class="read-more">Read More</a>
+                    </div>
+                </article>
+                <article class="blog-card">
+                    <img src="https://images.unsplash.com/photo-1608198093002-ad4e005484ec?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Blog 2">
+                    <div class="blog-content">
+                        <span class="date">Sep 28, 2023</span>
+                        <h3>Seasonal: Pumpkin Spice</h3>
+                        <p>Our limited edition pumpkin sourdough is back for the autumn season.</p>
+                        <a href="#" class="read-more">Read More</a>
+                    </div>
+                </article>
+                <article class="blog-card">
+                    <img src="https://images.unsplash.com/photo-1534432182912-63863115e106?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Blog 3">
+                    <div class="blog-content">
+                        <span class="date">Sep 15, 2023</span>
+                        <h3>The Perfect Morning Coffee</h3>
+                        <p>Pairing our pastries with the right roast for the ultimate breakfast.</p>
+                        <a href="#" class="read-more">Read More</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container text-center">
+            <div class="testimonial-box">
+                <p class="quote">"The only place in the city where the croissants actually taste like Paris. The atmosphere is stunning and the service is impeccable."</p>
+                <div class="author">- Sarah Jenkins, Food Critic</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="footer-section">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Lumière.</h3>
+                    <p>Artisan baking with a touch of luxury.</p>
+                    <div class="socials">
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Visit Us</h4>
+                    <p>124 Culinary Ave,<br>Metropolis District, NY</p>
+                    <p class="contact-info">hello@lumierebakery.com<br>(555) 123-4567</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Hours</h4>
+                    <ul class="hours-list">
+                        <li><span>Mon - Fri</span> <span>7:00 AM - 8:00 PM</span></li>
+                        <li><span>Sat - Sun</span> <span>8:00 AM - 9:00 PM</span></li>
+                    </ul>
+                </div>
+                <div class="footer-col map-col">
+                   <div class="map-placeholder">
+                       <i class="fa-solid fa-map-location-dot"></i>
+                       <p>Google Maps View</p>
+                   </div>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2024 Lumière Boulangerie. All rights reserved.
+            </div>
+        </div>
+    </section>
+
+    <div class="cart-overlay" id="cart-overlay" onclick="toggleCart()"></div>
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Order</h3>
+            <button class="close-cart" onclick="toggleCart()">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <p class="empty-msg">Your cart is empty.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="total-row">
+                <span>Total:</span>
+                <span id="cart-total">$0.00</span>
+            </div>
+            <button class="btn btn-primary btn-block" onclick="openCheckout()">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <div id="checkout-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeCheckout()">&times;</span>
+            <h2>Checkout</h2>
+            <form id="checkout-form" onsubmit="processOrder(event)">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" required>
+                </div>
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="tel" required>
+                </div>
+                <div class="form-group">
+                    <label>Pickup Date/Time</label>
+                    <input type="datetime-local" required>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Confirm Order</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
